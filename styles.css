@@ -423,7 +423,7 @@ margin-top: 20px;
    }
    .footer{
     background-color:var(--accent-color) ;
-    height:80vh;
+    height:50vh;
     padding:20px;
    }
    .footer-1{
@@ -595,6 +595,79 @@ margin-top: 20px;
        }
    }
     
+
+
+
+
+
+
+
+
+   /* ------------------ small functional CSS additions (append to existing file) ------------------ */
+
+   /* Mobile overlay nav links */
+   #mobileOverlay .mobile-link {
+       color: #fff;
+       text-decoration: none;
+       font-weight: 600;
+       padding: 8px 0;
+   }
+
+   /* ensure mobile close button style */
+   #mobileClose {
+       font-size: 28px;
+       line-height: 1;
+       background: none;
+       border: none;
+       color: #fff;
+   }
+
+   /* Slight highlight when search finds a menu heading */
+   .pract4 h2[style] {
+       transition: background 0.2s ease;
+   }
+
+   /* Make input elements' fonts consistent (tightening) */
+   .name,
+   .phone,
+   .email,
+   .options,
+   .date {
+       font-size: 1rem;
+       padding: 10px 12px;
+       border-radius: 6px;
+       box-sizing: border-box;
+   }
+
+   /* mobile date placeholder overlay text (if your old CSS doesn't have it) */
+   .date-placeholder-text {
+       font-size: 0.95rem;
+   }
+
+   /* small accessibility improvement: focus outline */
+   a:focus,
+   button:focus,
+   input:focus {
+       outline: 3px solid rgba(255, 179, 0, 0.18);
+       outline-offset: 2px;
+   }
+
+   /* keep footer text readable on small screens */
+   .footer-2 p {
+       margin: 0;
+   }
+
+   /* ensure carousel control icons visible on top of background */
+   .carousel-control-prev-icon,
+   .carousel-control-next-icon {
+       filter: none;
+   }
+
+   /* ensure menu filtering active state is visible (keeps your .all-1 style) */
+   .container4 .filter-btn.all-1 {
+       background-color: var(--accent-color);
+       color: var(--primary-color);
+   }
 
 
  
